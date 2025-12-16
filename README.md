@@ -22,30 +22,6 @@ A Streamlit web application that classifies IMDB movie reviews as positive or ne
 - Python 3.10+ recommended (the bundled `requirements.txt` expects a modern Python build).
 - Node-based tools are **not** required; everything runs on Python.
 
-## Setup
-
-1. **Clone and navigate**
-   ```powershell
-   git clone https://github.com/dukebismaya/sentiment_analysis_project.git
-   cd sentiment_analysis_project
-   ```
-2. **Create a virtual environment (optional but recommended)**
-   ```powershell
-   python -m venv myvenv
-   .\myvenv\Scripts\activate
-   ```
-3. **Install dependencies**
-   ```powershell
-   pip install -r requirements.txt
-   ```
-4. **Download NLTK stopwords** (first run only)
-   ```python
-   import nltk
-   nltk.download('stopwords')
-   ```
-5. **Ensure model artifacts exist**
-   - If you already have `sentiment_model.pkl` and `vectorizer.pkl`, keep them in the project root.
-   - Otherwise, open `analyzer.ipynb`, run through the cells to train a model, and save the artifacts using `joblib.dump`.
 
 ## Running the Streamlit App
 
